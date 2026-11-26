@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Courses</string>
+    <string name="food">ВкуснаяЕда</string>
+    <string name="fire">ОстывшийОгонек</string>
+    <string name="dog">Собакен</string>
+    <string name="bob">губкаБоб</string>
+    <string name="teodor">Теодор</string>
+    <string name="victory">ВыйгралАнтонаВклешРоял</string>
+    <string name="Теодор2">teodor2</string>
+    <string name="car">МояМашина</string>
+    <string name="street">Улица</string>
+    <string name="Теодор3">teodor3</string>
+    <string name="ava">МояАватарка</string>
+    <string name="tree">ЕлкаПодФонарем</string>
+    <string name="rainbow">Радуга</string>
+    <string name="roks">Камущки</string>
+</resources>
